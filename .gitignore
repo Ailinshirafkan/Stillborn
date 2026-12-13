@@ -1,0 +1,43 @@
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+.idea/
+
+# Build outputs
+Build/
+
+# IDE and editor files
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# Logs and crash reports
+*.log
+*.dmp
+CrashReportClient/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.old
+
+# Python tooling (if used by project scripts)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
