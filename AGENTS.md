@@ -1,7 +1,7 @@
 # Agent Instructions
 
 ## Project context
-- Project: Stillborn
+- Project: Moon
 - Studio / project owner: Baby Wolf Studio
 - Stage: Early Concept & Pre-production
 - Target: PC, stylized 3D, third-person, Unreal Engine 5
