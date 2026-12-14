@@ -1,6 +1,6 @@
 # Project Charter
 
-- **Project:** The Last Moon
+- **Project:** Stillborn
 - **Studio:** Baby Wolf Studio
 - **Stage:** Early Concept & Pre-production
 - **Engine:** Unreal Engine 5 (selected)
